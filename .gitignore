@@ -1,5 +1,28 @@
+# =============================================================================
+# Only the website (public_html) is tracked. No email, server config, or
+# private data. Root-level mail/, ssl/, logs/, etc. are never committed.
+# =============================================================================
+
 # WordPress config with credentials – use wp-config-sample.php as template
 public_html/newsite/wp-config.php
+
+# Email and private data – never commit
+mail/
+**/mail/
+*.eml
+**/cur/
+**/new/
+.contactemail
+.SpamExperts-*
+*.sql
+*.sql.gz
+*.sql.bz2
+
+# SSL / keys / secrets
+ssl/
+*.pem
+*.key
+*.crt
 
 # Hosting / server noise
 logs/
