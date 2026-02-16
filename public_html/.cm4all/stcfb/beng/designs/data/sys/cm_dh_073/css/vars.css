@@ -1,0 +1,270 @@
+
+body {
+	background-color:	${color.body.background-color};
+}
+body, .page_wrapper, .content_main_dho {
+	font-family:	${font.standard.font-family};
+	font-size:		${font.standard.font-size};
+	font-weight:	${font.standard.font-weight};
+	font-style:		${font.standard.font-style};
+}
+.page_wrapper a {
+	color:				${color.content.color};
+}
+h1, .cm-h1 {
+	font-size:		${font.h1.font-size};
+	font-family:	${font.h1.font-family};
+	font-weight:	${font.h1.font-weight};
+	font-style:		${font.h1.font-style};
+}
+h2, #title_wrapper h2 {
+	font-size:		${font.h2.font-size};
+	font-family:	${font.h2.font-family};
+	font-weight:	${font.h2.font-weight};
+	font-style:		${font.h2.font-style};
+}
+h3 {
+	font-size:		${font.h3.font-size};
+	font-family:	${font.h3.font-family};
+	font-weight:	${font.h3.font-weight};
+	font-style:		${font.h3.font-style};
+}
+h4, h5, h6 {
+	font-family:	${font.h1.font-family};
+}
+.title_wrapper h1 {
+	font-family:	${font.title.font-family};
+	font-size:		${font.title.font-size};
+	font-weight:	${font.title.font-weight};
+	font-style:		${font.title.font-style};
+}
+.title_wrapper h2 {
+	font-family:	${font.title.font-family};
+	font-size:		${font.title.font-size};
+	font-weight:	${font.title.font-weight};
+	font-style:		${font.title.font-style};
+}
+
+#cm_navigation a {
+	font-size:		${font.navigation.font-size};
+	font-family:	${font.navigation.font-family};
+	font-weight:	${font.navigation.font-weight};
+	font-style:		${font.navigation.font-style};
+}
+
+
+
+/* ################################################## */
+/* ################ INPUT ELEMENTS ################## */
+/* ################################################## */
+.page_wrapper .cm_widget input[type='text'], .page_wrapper .cm_widget input[type='date'], .page_wrapper .cm_widget input[type='datetime'], 
+.page_wrapper .cm_widget input[type='email'], .page_wrapper .cm_widget input[type='number'], .page_wrapper .cm_widget input[type='password'],
+.page_wrapper .cm_widget input[type='search'], .page_wrapper .cm_widget input[type='tel'], .page_wrapper .cm_widget input[type='time'],
+.page_wrapper .cm_widget input[type='url'], .page_wrapper .cm_widget textarea, .page_wrapper .cm_widget select,
+.page_wrapper .cm_widget button, .page_wrapper .cm_widget input[type='button'], .page_wrapper .cm_widget input[type='submit'], .page_wrapper .cm_widget input[type='reset'] {
+	border-radius:		0px;
+	padding:			9px 14px;
+	color:				${color.content.color};
+	background-color:	${color.content.background-color};
+	background-color:	rgba(${color.content.color.rgb},0.08);
+	border:				1px solid rgba(${color.content.color.rgb},0.15);
+	-webkit-transition:	color 0.3s, background-color 0.3s, box-shadow 0.3s, border 0.3s;
+	-moz-transition:	color 0.3s, background-color 0.3s, box-shadow 0.3s, border 0.3s;
+	-o-transition:		color 0.3s, background-color 0.3s, box-shadow 0.3s, border 0.3s;
+	transition:			color 0.3s, background-color 0.3s, box-shadow 0.3s, border 0.3s;
+	
+	font-family:	${font.standard.font-family};
+	font-size:		${font.standard.font-size};
+	font-weight:	${font.standard.font-weight};
+	font-style:		${font.standard.font-style};
+}
+.page_wrapper .cm_widget button, .page_wrapper .cm_widget input[type='button'], .page_wrapper .cm_widget input[type='submit'], .page_wrapper .cm_widget input[type='reset'] {
+	cursor:			pointer;
+}
+.page_wrapper .cm_widget input[type='text']:focus, .page_wrapper .cm_widget input[type='date']:focus, .page_wrapper .cm_widget input[type='datetime']:focus, 
+.page_wrapper .cm_widget input[type='email']:focus, .page_wrapper .cm_widget input[type='number']:focus, .page_wrapper .cm_widget input[type='password']:focus,
+.page_wrapper .cm_widget input[type='search']:focus, .page_wrapper .cm_widget input[type='tel']:focus, .page_wrapper .cm_widget input[type='time']:focus,
+.page_wrapper .cm_widget input[type='url']:focus, .page_wrapper .cm_widget textarea:focus, .page_wrapper .cm_widget select:focus, .page_wrapper .cm_widget select:focus option,
+.page_wrapper .cm_widget button:hover, .page_wrapper .cm_widget input[type='button']:hover, .page_wrapper .cm_widget input[type='submit']:hover, .page_wrapper .cm_widget input[type='reset']:hover {
+	color:				#FFFFFF;
+	color:				rgba(${color.content.background-color.rgb},1);
+	background-color:	rgba(0,0,0,0.7);
+	background-color:	rgba(${color.content.color.rgb},0.7);
+	box-shadow:			0px 0px 15px rgba(0,0,0,0.3);
+	outline:			none;
+}
+
+/**** SIDEBAR ****/
+.sidebar_wrapper .cm_widget input[type='text'], .sidebar_wrapper .cm_widget input[type='date'], .sidebar_wrapper .cm_widget input[type='datetime'], 
+.sidebar_wrapper .cm_widget input[type='email'], .sidebar_wrapper .cm_widget input[type='number'], .sidebar_wrapper .cm_widget input[type='password'],
+.sidebar_wrapper .cm_widget input[type='search'], .sidebar_wrapper .cm_widget input[type='tel'], .sidebar_wrapper .cm_widget input[type='time'],
+.sidebar_wrapper .cm_widget input[type='url'], .sidebar_wrapper .cm_widget textarea, .sidebar_wrapper .cm_widget select,
+.sidebar_wrapper .cm_widget button, .sidebar_wrapper .cm_widget input[type='button'], .sidebar_wrapper .cm_widget input[type='submit'], .sidebar_wrapper .cm_widget input[type='reset'] {
+	color:				${color.sidebar.color};
+	background-color:	${color.sidebar.background-color};
+	background-color:	rgba(${color.sidebar.color.rgb},0.08);
+	border:				1px solid rgba(${color.sidebar.color.rgb},0.15);
+}
+.sidebar_wrapper .cm_widget input[type='text']:focus, .sidebar_wrapper .cm_widget input[type='date']:focus, .sidebar_wrapper .cm_widget input[type='datetime']:focus, 
+.sidebar_wrapper .cm_widget input[type='email']:focus, .sidebar_wrapper .cm_widget input[type='number']:focus, .sidebar_wrapper .cm_widget input[type='password']:focus,
+.sidebar_wrapper .cm_widget input[type='search']:focus, .sidebar_wrapper .cm_widget input[type='tel']:focus, .sidebar_wrapper .cm_widget input[type='time']:focus,
+.sidebar_wrapper .cm_widget input[type='url']:focus, .sidebar_wrapper .cm_widget textarea:focus, .sidebar_wrapper .cm_widget select:focus, .sidebar_wrapper .cm_widget select:focus option,
+.sidebar_wrapper .cm_widget button:hover, .sidebar_wrapper .cm_widget input[type='button']:hover, .sidebar_wrapper .cm_widget input[type='submit']:hover, .sidebar_wrapper .cm_widget input[type='reset']:hover {
+	color:				rgba(${color.sidebar.background-color.rgb},1);
+	background-color:	rgba(${color.sidebar.color.rgb},0.7);
+}
+
+/*****  FALLBACK FOR OLD SHOP *****/
+.shopWidgetSeperatedDiv input[type='text'], .shopWidgetSeperatedDiv button, .shopWidgetSeperatedDiv input[type='button'], .shopWidgetSeperatedDiv input[type='submit'], .shopWidgetSeperatedDiv input[type='reset'] {
+	padding:		8px 3px;
+	min-width:		45px;
+}	
+.shopWidgetSeperatedDiv button, .shopWidgetSeperatedDiv input[type='button'], .shopWidgetSeperatedDiv input[type='submit'], .shopWidgetSeperatedDiv input[type='reset'] {
+	background-size: 	cover !important;
+	border:				none;
+}
+
+
+
+
+
+.toggle_navigation, .title_wrapper, .logo_wrapper {
+	background-color:	${color.content.background-color};
+}
+.toggle_navigation a {
+	color:				${color.content.color};
+	color:				rgba(${color.content.color.rgb},0.7);
+}
+.title_wrapper {
+	color:				${color.content.color};
+	border-bottom:		1px solid ${color.content.border-color};
+	border-bottom:		1px solid rgba(${color.content.border-color.rgb},0.4);
+}
+.logo_wrapper {
+	border-bottom:		1px solid ${color.content.border-color};
+	border-bottom:		1px solid rgba(${color.content.border-color.rgb},0.4);
+}
+.toggle_navigation {
+	border-bottom:		1px solid ${color.content.border-color};
+	border-bottom:		1px solid rgba(${color.content.border-color.rgb},0.4);
+}
+.page_wrapper {
+	background-color:	${color.content.background-color};
+	color:				${color.content.color};
+}
+.page_wrapper h1,
+.page_wrapper .cm-h1,
+.page_wrapper h2,
+.page_wrapper h3 {
+	color:			${color.content.headline.color};;
+´}
+.sidebar_wrapper {
+	color:				${color.sidebar.color};
+	background-color:	${color.sidebar.background-color};
+	background-color:	rgba(${color.sidebar.background-color.rgb},0.06);
+}
+.sidebar_wrapper h1,
+.sidebar_wrapper .cm-h1,
+.sidebar_wrapper h2,
+..sidebar_wrapper h3 {
+	color:			${color.sidebar.headline.color};;
+´}
+.sidebar_wrapper a {
+	color:				${color.sidebar.color};
+}
+
+.subtitle {
+	border-bottom:		5px solid ${color.content.border-color};
+	border-bottom:		5px solid rgba(${color.content.border-color.rgb},0.4);
+}
+
+
+.footer_wrapper {
+	border-top:			1px solid ${color.content.border-color};
+	border-top:			1px solid rgba(${color.content.border-color.rgb},0.4);
+}
+
+
+.scrollup a {
+	border:				1px solid ${color.content.border-color};
+	background-color:	${color.content.background-color};
+	color:				${color.content.color};
+}
+
+
+.navigation_wrapper {
+	border-bottom:		1px solid ${color.content.border-color};
+	border-bottom:		1px solid rgba(${color.content.border-color.rgb},0.4);
+	background-color:	${color.content.background-color};
+}
+
+.navigation_wrapper > ul > li:hover,
+.navigation_wrapper > ul > li.cm_current {
+	border-bottom:		3px solid ${color.content.headline.color};
+}
+.navigation_wrapper > ul > li > a {
+	color:				${color.content.color};
+}
+.navigation_wrapper > ul > li > ul > li > a {
+	background-color:	${color.content.background-color};
+	color:				${color.content.color};
+	border-left:		3px solid ${color.content.background-color};
+	border-right:		3px solid ${color.content.background-color};
+}
+.navigation_wrapper > ul > li > ul > li > ul > li > a {
+	color:				${color.content.background-color};
+	background-color:	${color.content.color};
+	border-left:		3px solid ${color.content.color};
+	border-right:		3px solid ${color.content.color};
+}
+.navigation_wrapper > ul > li > ul > li:hover > a,
+.navigation_wrapper > ul > li > ul > li.cm_current > a {
+	border-left:		3px solid ${color.content.color};
+	border-right:		3px solid ${color.content.color};
+}
+.navigation_wrapper > ul > li > ul > li > ul > li:hover > a,
+.navigation_wrapper > ul > li > ul > li > ul > li.cm_current > a {
+	color:				${color.content.color};
+	background-color:	${color.content.background-color};
+	border-left:		3px solid ${color.content.color};
+	border-right:		3px solid ${color.content.color};
+}
+
+
+
+
+.navigation_wrapper li.cm_has_subnavigation > a:after {
+    border-color: 		${color.content.color} transparent -moz-use-text-color;
+	-webkit-transition:	border-color 0.4s;
+	transition:			border-color 0.4s;
+}
+.navigation_wrapper li.cm_has_subnavigation.cm_current > a:after,
+.navigation_wrapper li.cm_has_subnavigation:hover > a:after {
+    border-color: 		${color.content.color} transparent -moz-use-text-color;
+}
+.navigation_wrapper li.cm_has_subnavigation > ul li.cm_has_subnavigation > a:after {
+    border-color:		${color.content.color} transparent -moz-use-text-color;
+	-webkit-transition:	border-color 0.4s;
+	transition:			border-color 0.4s;
+}
+.navigation_wrapper li.cm_has_subnavigation > ul li.cm_has_subnavigation.cm_current > a:after,
+.navigation_wrapper li.cm_has_subnavigation > ul li.cm_has_subnavigation:hover > a:after {
+    border-color: 		${color.content.color} transparent -moz-use-text-color;
+}
+
+
+
+@media only screen and (min-width: 1px) and (max-width: 767px) {    /* ---- Handy Landscape ---- */
+	
+
+
+	.navigation_wrapper > ul > li,
+	.navigation_wrapper > ul > li:hover,
+	.navigation_wrapper > ul > li.cm_current {
+		border-bottom:		1px solid rgba(${color.content.color.rgb},0.2);
+	}
+	.navigation_wrapper > ul > li:last-child {
+		border-bottom:		none;
+	}
+
+}

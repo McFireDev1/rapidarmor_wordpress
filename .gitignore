@@ -1,0 +1,52 @@
+# WordPress config with credentials – use wp-config-sample.php as template
+public_html/newsite/wp-config.php
+
+# Hosting / server noise
+logs/
+tmp/
+.softaculous/
+
+# Logs and debug
+*.error.log
+error_log
+public_html/newsite/error_log
+public_html/error_log
+
+# WordPress debug
+wp-content/debug.log
+public_html/newsite/wp-content/debug.log
+
+# Wordfence and other plugin logs/cache
+public_html/newsite/wp-content/wflogs/
+public_html/newsite/wp-content/cache/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Optional: uncomment to exclude uploads (large media)
+# public_html/newsite/wp-content/uploads/
+
+# Other server/hosting files at repo root (only track public_html)
+.cpanel/
+.cphorde/
+.sitepad/
+.wp-toolkit-identifier
+.bash_logout
+.bash_profile
+.bashrc
+.zshrc
+.lastlogin
+.contactemail
+.myimunify_id
+.imunify_patch_id
+.SpamExperts-*
+etc/
+mail/
+ssl/
+clam_quarantine/
+quarantine/

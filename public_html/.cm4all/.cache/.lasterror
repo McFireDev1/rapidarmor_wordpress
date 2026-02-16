@@ -1,0 +1,34 @@
+Failed to connect to config.sites.dedicated.co.za port 80 after 2572 ms: Could not connect to server
+
+Array
+(
+    [url] => http://config.sites.dedicated.co.za/1381511/1/000000294157.umtl:sys-cm_dh_073:/Events/Engineering-Community-Conference-2016-17-March-2016/index.php/
+    [content_type] => 
+    [http_code] => 0
+    [header_size] => 0
+    [request_size] => 0
+    [filetime] => -1
+    [ssl_verify_result] => 0
+    [redirect_count] => 0
+    [total_time] => 2.572802
+    [namelookup_time] => 0.007171
+    [connect_time] => 0
+    [pretransfer_time] => 0
+    [size_upload] => 0
+    [size_download] => 0
+    [speed_download] => 0
+    [speed_upload] => 0
+    [download_content_length] => -1
+    [upload_content_length] => -1
+    [starttransfer_time] => 0
+    [redirect_time] => 0
+    [redirect_url] => 
+    [primary_ip] => 
+    [certinfo] => Array
+        (
+        )
+
+    [primary_port] => -1
+    [local_ip] => 
+    [local_port] => -1
+)

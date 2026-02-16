@@ -1,0 +1,3 @@
+# robots.txt for www.rapidarmor.com
+User-agent: *
+Sitemap: http://www.rapidarmor.com/sitemap.xml
