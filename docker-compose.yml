@@ -1,0 +1,41 @@
+# Local development: WordPress (Rapid Armor) + MySQL
+# Usage: see README.md
+
+name: rapidarmor
+
+services:
+  db:
+    image: mysql:5.7
+    environment:
+      MYSQL_DATABASE: wordpress
+      MYSQL_USER: wordpress
+      MYSQL_PASSWORD: wordpress
+      MYSQL_ROOT_PASSWORD: root
+    volumes:
+      - wp_local_db:/var/lib/mysql
+    ports:
+      - "3306:3306"
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "root", "-proot"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  web:
+    build: .
+    ports:
+      - "8080:80"
+    volumes:
+      - ./public_html/newsite:/var/www/html
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      # Used only if you rely on env in wp-config; see README
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_NAME: wordpress
+      WORDPRESS_DB_USER: wordpress
+      WORDPRESS_DB_PASSWORD: wordpress
+
+volumes:
+  wp_local_db:
